@@ -1,0 +1,18 @@
+# GitHub Practice Project
+
+This is a random file created for GitHub exercise.
+
+## Purpose
+- Learn git init
+- Learn git add & commit
+- Learn git push
+- Practice pull requests
+
+## Author
+Maya Majhi
+
+## Date
+February 2026
+
+## Notes
+Consistency beats perfection. Keep practicing GitHub daily 🚀
